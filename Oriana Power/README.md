@@ -4,7 +4,7 @@ Project numbers (O1–O9) match the "Oriana Power BESS" sheet in `SPEC SHEET OF 
 
 | Project | File | Source |
 |---|---|---|
-| O1 NTPC NVVN – Giral, Rajasthan 125 MW / 250 MWh | O1 … NVVN Rajasthan RfS 500MW 1000MWh.pdf (matched by date/location; RfS does not name Oriana) | https://solarquarter.com/wp-content/uploads/2025/02/1740662137451.pdf |
+| O1 NTPC NVVN – Giral, Rajasthan 125 MW / 250 MWh | O1 … NVVN Rajasthan RfS 500MW 1000MWh.pdf (matched by date only – this NVVN RfS lists Surpura, Ramgarh, Kalisindh and Suratgarh, not Giral; Giral is a site in the RVUNL RfS, see O3) | https://solarquarter.com/wp-content/uploads/2025/02/1740662137451.pdf |
 | O2 KPTCL Karnataka 50 MW / 100 MWh | O2 … REC PDCL budgetary quote note.pdf (refers to KPTCL RfS dated 18-Feb-2025; RfS itself not public) | https://www.recpdcl.in/assets/data/tenders/KPTCLBESS20032025.pdf |
 | O3 RVUNL Heerapura, Jaipur 50 MW / 100 MWh | O3 … RVUNL RfS 500MW 1000MWh.pdf | https://jmkresearch.com/wp-content/uploads/2024/11/RVUNL-500-MW1000-MWh-BESS-Rajasthan-November-2024.pdf |
 | O4 TGGENCO Telangana 50 MW / 100 MWh | O4 … RfS 250MW 500MWh.pdf | https://solarquarter.com/wp-content/uploads/2025/01/1737766530658.pdf |
