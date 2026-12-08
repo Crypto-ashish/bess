@@ -22,3 +22,8 @@ in Gurugram on the HERC tariff – replace them with real bills and quotes. Swit
 
 **buyer-evaluation-model/** – Python (openpyxl) scripts that generate the workbook. Run `python build5.py`;
 it writes the .xlsx to the repo root. Open it in Excel (or recalculate with LibreOffice) to get the values.
+
+**BESS_39Spec_Impact_Cost_Performance_Durability.xlsx** – how each of the 39 SMC spec items changes battery
+cost, performance and durability (H/M/L influence, 2026 options, Kharkhoda 1 MW value, recommended spec for the
+20 MW RFQ), 12 key levers with numbers, six battery options scored on ₹ per delivered kWh, sensitivity and
+sources (researched 8-Dec-2026). Built by `spec-impact-study/build_spec_impact.py`.
