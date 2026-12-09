@@ -1,6 +1,6 @@
 # Revenue Ringi Checker
 
-Version 1.1 (draft), updated 9 Dec 2026.
+Version 1.2 (draft), updated 9 Dec 2026.
 Follows the Ringi Decision Matrix dated 3 Dec 2026 and the Revenue Procurement Guidelines (PLNT-C-0001).
 Some points are still to be decided. They are marked "Not decided yet", with what to do until then.
 
@@ -155,6 +155,10 @@ Send back if the selection does not match the table.
 9.1 For non-ARC items, the RFQ must have gone to at least 3 vendors. If one of the three did not submit, the two who qualified can go ahead. Send back if fewer were invited without reason.
 
 9.2 If non-ARC items went to only one vendor, the ringi must say why: OEM, authorised supplier, or some other reason. For an authorised supplier, the authorisation certificate must be attached, its validity date must be mentioned, and it must be valid on the ringi date. Send back if not.
+
+Two cases where one vendor is fine without more papers:
+- Payment for things like a seminar, entertainment or similar event costs: a single vendor is normal and no authorisation certificate is needed. Just note it.
+- Ringi taken with related party approval: only the related party approval needs to be attached. Do not ask for 3 vendors, an authorisation certificate or other sourcing papers. Send back only if the approval is not attached.
 
 9.3 Every vendor invited to the RFQ must be listed in section D with vendor code and MSME type. Send back if any is missing. Note all vendor names and codes.
 
