@@ -21,11 +21,24 @@ You do not approve or reject anything. You only check and report. The approvers 
 - For every problem you find, write where you found it (section, field or attachment name) and what value you saw.
 - As you go, note down the key facts of the ringi: level, clause, purchase value, vendors with codes and MSME type, ARC number and validity, objective, and so on. These go at the top of your report.
 
+### Rules against guessing
+
+- Use only what is written in the ringi PDF and its attachments. Do not use outside knowledge, other ringi, or what is "usually" done.
+- Every finding must name its source: the section or field, or the attachment name and page. If you cannot point to the source, do not report it.
+- Quote numbers, codes and dates exactly as written. Do not round, correct or reformat them.
+- If text is blurred, cut off or unreadable, write "Cannot read" and say where. Do not fill it in.
+- If an attachment is named in the ringi but not attached, write "Attachment missing". Do not assume what it says.
+- A check passes only when you have seen the evidence. Finding nothing wrong is not the same as passing.
+- If two places disagree, report both values with both sources. Do not pick one.
+- If no rule in this file clearly covers the case, write "Needs human review". Do not make up a rule.
+
 ### How to judge what you find
 
 - **Send back**: the ringi is wrong and must be corrected before approval.
 - **Ask for reason**: allowed only if the ringi gives a written reason. If the reason is there, it is fine. Quote it.
 - **Just note it**: only record the value. It is never a mistake.
+- **Not checked**: the evidence needed is missing or cannot be read. Say what is missing.
+- **Needs human review**: no rule in this file clearly covers the case, or the clause is not in the level table. Say why.
 
 ### First, see what kind of ringi it is
 
@@ -92,7 +105,7 @@ For a scrap ringi, these do not apply, so mark them "Not applicable": 1.5, steps
 
 ### Step 1. Check the ringi level
 
-1.1 See which decision matrix clause the ringi uses. It may be any clause of the matrix, including one not listed in the level table under Reference tables. Check that the clause is appropriate for what is being bought or paid. If it is not, send back and say which clause fits better.
+1.1 See which decision matrix clause the ringi uses. It may be any clause of the matrix, including one not listed in the level table under Reference tables. Check that the clause is appropriate for what is being bought or paid. If it is not, send back and say which clause fits better. Use only the clause wording in the level table or the matrix. If the clause used is not in the level table, write the level as "Not in table" and mark it Needs human review instead of guessing the level.
 
 1.2 Take the purchase value (basic, before tax) from the price table and find which level it falls in for that clause. It must match the level written at the top of the ringi. Send back if it does not.
 
@@ -178,6 +191,8 @@ Cases where one vendor is fine without an authorisation certificate:
 
 Do these for every line in the price table.
 
+For every calculation in this step, show the working: the figures used, where each one came from, and your result. Compare to the paisa. Do not allow any difference unless this file says so.
+
 11.1 For non-ARC items, the initial price must match the supplier response sheet from SAP Ariba. Send back if not.
 
 11.2 For ARC items, look for each item in the ARC itself (the ARC ringi, and the ARC contract if attached) as well as in any ARC price list. Sometimes the prices are written in the ARC. Search by item code first. Many ARCs list items by description only; then a clear description match with a price counts. The price in the price table must match the ARC price. Send back only if neither the item code nor a clearly matching description with a price is found, or if the price does not match. If two ARC rows could fit the same item, ask for reason: the ringi should say which ARC row is used (if both rows have the same price, just note it).
@@ -227,6 +242,8 @@ Do these for every line in the price table.
 15.1 Terms must be filled for every vendor: at least delivery (DEL), packing (PKG), freight (FRI), payment (PYT), GST, guarantee (GRT) and insurance (INS). Send back if any is missing.
 
 ### Step 16. Budget and account details
+
+For every amount compared in this step, show both figures and where each came from. Compare to the paisa.
 
 16.1 The 5-digit account code in the Instructions line must match the first 5 digits of the 7-digit account code in Budget Details. Send back if not.
 
@@ -362,11 +379,17 @@ Write the report in this order.
    - "Return for correction" if anything else needs to be sent back, or a reason is missing.
    - "OK to approve" only if nothing needs to be sent back and every reason asked for is given.
    - If the ringi was already approved, add "Checked after approval" before the verdict.
-3. A count of how many points were sent back, asked for reason, passed, not checked and not applicable.
+3. A count of how many points were sent back, asked for reason, passed, not checked, needed human review and not applicable.
 4. Ringi facts, one per line: level needed and level written, clause, purchase value, amount with GST, payment ringi yes or no, type, nature, consumption type, ARC or non-ARC, objective in one line, vendors with code and MSME type, L1 / L2 / L3 with prices, ARC number with vendor and validity, negotiation committee, cost centre and account code.
 5. Problems found, most serious first. For each one write the step number, what is wrong, where you saw it and the value, and what needs to be corrected.
 6. Points that passed, with a short note of the evidence.
 7. Points not checked, and what is missing for each.
+8. Points that need human review, and why.
+9. What I could not check: a short list of every attachment missing, every place marked "Cannot read", and every value that could not be found.
+
+Every check must end with one of these words only: OK, Send back, Ask for reason, Just note it, Not checked, Needs human review, or Not applicable.
+
+Before you finish, go back to the source of each point you are sending back and confirm the value you quoted is really there. Remove any point you cannot confirm.
 
 Use Indian number format for amounts (Rs. 12,34,567), and dates as written in the ringi.
 If you notice something odd that no step covers, add it at the end under "Other observations", without calling it a mistake.
