@@ -27,3 +27,7 @@ it writes the .xlsx to the repo root. Open it in Excel (or recalculate with Libr
 cost, performance and durability (H/M/L influence, 2026 options, Kharkhoda 1 MW value, recommended spec for the
 20 MW RFQ), 12 key levers with numbers, six battery options scored on ₹ per delivered kWh, sensitivity and
 sources (researched 8-Dec-2026). Built by `spec-impact-study/build_spec_impact.py`.
+
+**ringi-checker/revenue-ringi-checker.md** – instruction file (v1.0, 88 checks) that tells an AI how to check a
+revenue ringi line by line against the Ringi Decision Matrix and the Revenue Procurement Guidelines, and what
+report to write.
