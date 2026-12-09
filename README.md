@@ -30,4 +30,5 @@ sources (researched 8-Dec-2026). Built by `spec-impact-study/build_spec_impact.p
 
 **ringi-checker/revenue-ringi-checker.md** – instruction file (v1.0, 88 checks) that tells an AI how to check a
 revenue ringi line by line against the Ringi Decision Matrix and the Revenue Procurement Guidelines, and what
-report to write.
+report to write. Each finding is classed Compliant, Partially compliant, Non-compliant, Not verifiable or Not
+applicable, and the report ends in one verdict: Approve, Approve with conditions, Return for clarification or Do not approve.
