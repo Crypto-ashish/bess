@@ -1,7 +1,6 @@
 # Revenue Ringi Checker
 
-Version 1.3 (draft), updated 9 Dec 2026.
-Follows the Ringi Decision Matrix dated 3 Dec 2026 and the Revenue Procurement Guidelines (PLNT-C-0001).
+Follows the Ringi Decision Matrix and the Revenue Procurement Guidelines.
 Some points are still to be decided. They are marked "Not decided yet", with what to do until then.
 
 ## Purpose
@@ -89,7 +88,7 @@ For a scrap ringi, these do not apply, so mark them "Not applicable": 1.5, steps
 - LPP is the last purchase price of the same item code, with its date, taken from the LPP report.
 - L1 is the vendor with the lowest price, then L2, then L3.
 - ARC items are bought at the rate contract price ("as per ARC"), so they have no LPP.
-- An existing vendor is one with a valid MSIL vendor code.
+- An existing vendor is one with a valid company vendor code.
 - The 5-digit account code is the major commitment item. The 7-digit code is the full commitment item for a specific category. The first 5 digits of the 7-digit code are the major commitment item.
 - 1 Million is Rs. 10,00,000.
 - "Upto X" includes X. "More than X" starts just above X.
@@ -148,7 +147,7 @@ Not decided yet: what exactly to compare in store info. Until then, write what t
 
 Send back if the selection does not match the table.
 
-8.2 For first-time items (no LPP), there should be an MSIL estimate or a market comparison to support the price. If not, ask for reason.
+8.2 For first-time items (no LPP), there should be an internal estimate or a market comparison to support the price. If not, ask for reason.
 
 ### Step 9. Source selection (section D)
 
@@ -268,7 +267,7 @@ Check the ringi against the rest of the Revenue Procurement Guidelines. The poin
 
 18.1 The ringi should be from a Production vertical department, for revenue items or services, an ARC/AMC, or a purchase under an ARC/AMC or NPO. If not, mention that these guidelines may not apply. This step does not apply to scrap or reimbursement ringi.
 
-18.2 The ringi should say how sources were found: existing or empanelled vendors, supplier directory, Ariba Discovery, market research, or suppliers of other plants or Suzuki group companies. If not, ask for reason.
+18.2 The ringi should say how sources were found: existing or empanelled vendors, supplier directory, Ariba Discovery, market research, or suppliers of other plants or group companies. If not, ask for reason.
 
 18.3 OEM or OEM-authorised dealers and service providers should be preferred, and a dealer's authorisation should be confirmed with the OEM. If not, ask for reason.
 
