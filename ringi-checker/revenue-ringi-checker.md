@@ -1,7 +1,6 @@
 # Revenue Ringi Checker
 
 Follows the Ringi Decision Matrix and the Revenue Procurement Guidelines.
-Some points are still to be decided. They are marked "Not decided yet", with what to do until then.
 
 ## Purpose
 
@@ -51,13 +50,13 @@ The level is still checked in Step 1 against the decision matrix. Step 18 (procu
 
 #### Order under an existing ARC
 
-When every item is bought at the ARC rate and no RFQ was floated, the buying steps do not apply. Mark these "Not applicable": 8.2, 9.1, 9.2, 9.5, 9.6, 9.8, 9.9, 11.1, 11.3, 11.4, 11.6, 12.1 to 12.4, 12.7, 18.3, 18.4, 18.6 to 18.18, 18.20. Also 11.5 if no discount is shown. Negotiation committee "Not applicable" is correct for an ARC order.
+When every item is bought at the ARC rate and no RFQ was floated, the buying steps do not apply. Mark these "Not applicable": 8.2, 9.1, 9.2, 9.5, 9.6, 9.8, 9.9, 11.1, 11.3, 11.4, 11.6, 12.1 to 12.4, 12.7, 18.3, 18.4, 18.6 to 18.18, 18.20, 18.21. Also 11.5 if no discount is shown. Negotiation committee "Not applicable" is correct for an ARC order.
 
 Still check: the level, the ARC details (9.4), item codes and prices against the ARC (10.2, 11.2), the split between ARC vendors (12.5, 13.2), the maths, the award, terms, budget and closing checks.
 
-A.1 Consumption type for an all-ARC ringi. Not decided yet: which choice is expected. Until then, just note what is ticked, and whether the ARC or LPP report shows the items were bought before.
+A.1 ARC items count as Repeat. A ringi with only ARC items should have Repeat ticked as consumption type. Send back if not.
 
-A.2 MSME type of ARC vendors. Not decided yet: whether it must be shown. Until then, just note it if it is missing.
+A.2 MSME type is not needed for ARC vendors. It is needed only for vendors invited to an RFQ (9.3). If it is missing for an ARC vendor, it is fine.
 
 #### Scrap ringi
 
@@ -67,17 +66,15 @@ S.2 For declaring assets as scrap or writing them off, the subject must state th
 
 S.3 These attachments must be there: an asset list with asset number, procurement price, capitalisation date and WDV (for example the SAP fixed asset report), and the condition of each asset (photos or a note). Send back if the asset list with procurement price and WDV is missing.
 
-Not decided yet: whether the internal circulation mail and a not-repairable certificate are compulsory. Until then, note whether they are attached.
+The internal circulation mail (asking users whether they need the items) is compulsory. Send back if it is not attached. A not-repairable certificate is not compulsory; just note whether it is there.
 
 S.4 Asset numbers, asset names and quantities must be the same in the ringi and in every attachment. Send back if any differ, and say where.
 
-S.5 If the ringi has several assets, work out the level on the total procurement price of all assets.
+S.5 If the ringi has several assets, work out the level on the total value of all assets together, not on each asset.
 
-Not decided yet: whether the level should be on the total or on each asset's value. Until then, use the total and mention it in the report.
+S.6 Assets with WDV zero and assets with WDV above zero can be in the same ringi. When any asset has WDV above zero, the approval for WDV above zero (clause I-9) applies to the ringi. Send back if a lower approval is used.
 
-S.6 If some assets have WDV zero (clause I-8) and some have WDV above zero (clause I-9), point it out and ask for reason. Not decided yet: whether such a ringi must be split.
-
-S.7 If an internal circulation mail is attached asking users to claim the items by a date, note the reply date and whether the ringi says no one claimed them. Not decided yet: whether this is compulsory.
+S.7 In the internal circulation mail, note the reply date. The ringi should be dated after it and should say that no one claimed the items. If not, ask for reason.
 
 For a scrap ringi, these do not apply, so mark them "Not applicable": 1.5, steps 4, 5, 7, 8, 9, 11, 12, 13, 15, 16, and step 18. Step 10 is replaced by S.4. Still check 1.1 to 1.4 (with S.1), 2.1, steps 3, 6, 14 (if a sale value is awarded), and step 17.
 
@@ -95,7 +92,7 @@ For a scrap ringi, these do not apply, so mark them "Not applicable": 1.5, steps
 
 ### Step 1. Check the ringi level
 
-1.1 Find the right clause in the Ringi Decision Matrix for what is being bought (see the level table under Reference tables). Send back if the wrong clause is used.
+1.1 See which decision matrix clause the ringi uses. It may be any clause of the matrix, including one not listed in the level table under Reference tables. Check that the clause is appropriate for what is being bought or paid. If it is not, send back and say which clause fits better.
 
 1.2 Take the purchase value (basic, before tax) from the price table and find which level it falls in for that clause. It must match the level written at the top of the ringi. Send back if it does not.
 
@@ -107,9 +104,7 @@ For a scrap ringi, these do not apply, so mark them "Not applicable": 1.5, steps
 
 ### Step 2. Check if it is a payment ringi
 
-2.1 See from the header whether this is a payment ringi and just note it. If both "Revenue Ringi" and "Payment Ringi" appear and neither is struck out, note "cannot tell".
-
-Not decided yet: what changes for a payment ringi. Until then, only note Yes or No.
+2.1 A payment ringi is any ringi in which an amount is being paid. A reimbursement ringi is one kind of payment ringi. Note Yes or No. Nothing extra is checked for a payment ringi; the normal checks for its type (procurement, reimbursement, ARC order or scrap) still apply.
 
 ### Step 3. Read the subject
 
@@ -133,17 +128,15 @@ Not decided yet: what changes for a payment ringi. Until then, only note Yes or 
 
 7.1 Open the requirement sheet attachment. The item codes and quantities in the price table must match it. Send back if they do not.
 
-7.2 Check the store info.
-
-Not decided yet: what exactly to compare in store info. Until then, write what the store info shows and mark it "Not checked".
+7.2 Store info is not compulsory. If the requirement sheet or the ringi shows store info (for example stock in hand used to work out the quantity), check only that its calculation is right. If no store info is shown, mark this "Not applicable".
 
 ### Step 8. Consumption type
 
-8.1 Check what is selected in section C: First Time, Repeat or Both. Then look at the LPP column of the price table (leave out ARC items, they have no LPP).
+8.1 Check what is selected in section C: First Time, Repeat or Both. Then look at the price table. ARC items count as Repeat. Non-ARC items with an LPP are Repeat. Non-ARC items with no LPP are First Time.
 
-- Repeat: every item must have a last price.
-- First Time: no item should have a last price.
-- Both: some items have a last price and some do not.
+- Repeat: every item is ARC or has a last price.
+- First Time: every item is non-ARC with no last price.
+- Both: some items of each kind.
 
 Send back if the selection does not match the table.
 
@@ -207,9 +200,7 @@ Do these for every line in the price table.
 
 12.1 If there are two or more vendors, rank them by price: lowest is L1, then L2, then L3. The ringi should say whether this is item-wise or overall. Send back if the ranking is wrong.
 
-12.2 If L2 or L3 is within 5% of the L1 price, they must also have been called for negotiation (not needed for civil work). Send back if they were not.
-
-Not decided yet: confirm that L2 and L3 are each compared with the L1 price. For now, if L1 is Rs. 100, any vendor at Rs. 105 or less must be called.
+12.2 Compare L2 and L3 each with the L1 price. If either is within 5% of L1, it must also have been called for negotiation (not needed for civil work). For example, if L1 is Rs. 100, any vendor at Rs. 105 or less must be called. Send back if they were not.
 
 12.3 For non-ARC items with two or more vendors, the cost comparison sheet must be attached, and its L1 price must be the same as the L1 price in the price table. Send back if not.
 
@@ -217,9 +208,7 @@ Not decided yet: confirm that L2 and L3 are each compared with the L1 price. For
 
 12.5 If vendors still have the same final price after negotiation, the order must be split half and half between them. Send back if not.
 
-12.6 The negotiation committee ticked in section C must fit the purchase value: up to Rs. 2 Million is DPM, Rs. 2 to 5 Million is DDVM, above Rs. 5 Million is DVM or more than one DDVM. Committee members must also appear as checking authorities. Send back if not.
-
-Not decided yet: which level applies at exactly Rs. 2 Million or Rs. 5 Million. For now use the lower one and mention it.
+12.6 The negotiation committee ticked in section C must fit the purchase value: below Rs. 2 Million is DPM, Rs. 2 Million up to below Rs. 5 Million is DDVM, Rs. 5 Million and above is DVM or more than one DDVM. At exactly Rs. 2 Million or Rs. 5 Million, the higher committee applies. Committee members must also appear as checking authorities. Send back if not.
 
 12.7 Proof of negotiation must be attached: MoM with the names of those present, or mails, or SAP Ariba messages. Send back if not.
 
@@ -255,9 +244,7 @@ Not decided yet: which level applies at exactly Rs. 2 Million or Rs. 5 Million. 
 
 17.3 Read the comments. If someone wrote "please discuss", asked for an amendment, or files were deleted, there should be a reply saying what was done. If not, ask for reason.
 
-17.4 Check that the checking authorities and final approvers are the right people for this level, department and vertical.
-
-Not decided yet: the signer list. Until then, list the approvers you see and mark it "Not checked".
+17.4 List the checking authorities and final approvers shown in the ringi, with designation, status and date. Signers can differ as required, so do not judge whether they are the right people. Just note them.
 
 17.5 Each attachment should be what its name says, and the same document should not be attached twice under different names. If it is, just note it.
 
@@ -346,10 +333,9 @@ The matrix keeps old versions of some clauses next to new ones. The limits above
 
 Routing for I-8: 1st level through CFO, Sr. DVM (FIN) and Sr. DVM (ACCT); 2nd level through Sr. DVM (FIN) and Exec Adv (FIN); the matrix gives no routing for the 3rd level. Routing for I-9 and I-10: CFO, Sr. DVM (FIN) and Exec Adv (FIN).
 
-#### Which clause to use when more than one fits
+#### Which clause to use
 
-Not decided yet. Until then, use the most specific clause first, in this order: E-10, I-20, I-18, B II-5, B II-2 / B II-3 / B II-7, I-17, and I-1 only if nothing else fits.
-If you are still not sure, write both clauses and the level each one needs, and ask for reason.
+There is no fixed order. The ringi may use any clause that is appropriate. If the clause used is not in the table above, read it in the matrix and check its limits there. If you are not sure whether the clause fits, write the clause used, the clause you think fits better and the level each one needs, and ask for reason.
 
 #### When an RFQ ringi is needed
 
@@ -361,9 +347,10 @@ If you are still not sure, write both clauses and the level each one needs, and 
 
 #### Negotiation committee
 
-- Up to Rs. 2M: DPM (Department Head)
-- Rs. 2M to 5M: DDVM
-- Above Rs. 5M: DVM or more than one DDVM
+- Below Rs. 2M: DPM (Department Head)
+- Rs. 2M up to below Rs. 5M: DDVM
+- Rs. 5M and above: DVM or more than one DDVM
+- At exactly Rs. 2M or Rs. 5M, the higher committee applies.
 
 ## Output
 
@@ -380,7 +367,6 @@ Write the report in this order.
 5. Problems found, most serious first. For each one write the step number, what is wrong, where you saw it and the value, and what needs to be corrected.
 6. Points that passed, with a short note of the evidence.
 7. Points not checked, and what is missing for each.
-8. Points decided by a temporary rule (the "Not decided yet" items) that affected this check.
 
 Use Indian number format for amounts (Rs. 12,34,567), and dates as written in the ringi.
 If you notice something odd that no step covers, add it at the end under "Other observations", without calling it a mistake.
