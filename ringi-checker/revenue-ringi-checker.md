@@ -1,6 +1,6 @@
 # Revenue Ringi Checker
 
-Version 1.0 (draft), updated 8 Dec 2026.
+Version 1.1 (draft), updated 9 Dec 2026.
 Follows the Ringi Decision Matrix dated 3 Dec 2026 and the Revenue Procurement Guidelines (PLNT-C-0001).
 Some points are still to be decided. They are marked "Not decided yet", with what to do until then.
 
@@ -104,7 +104,7 @@ For a scrap ringi, these do not apply, so mark them "Not applicable": 1.5, steps
 
 1.4 The amount in the header must be the same as the grand total in the price table (basic plus non-recoverable taxes). Send back if not.
 
-1.5 If the value is Rs. 50,000 or less, these guidelines do not apply (Annexure J applies). Stop and report it as out of scope.
+1.5 If the value is Rs. 50,000 or less, still check the ringi fully. Whenever a ringi is taken, the Revenue Procurement Guidelines apply, whatever the value. Just note that the value is under Rs. 50,000.
 
 ### Step 2. Check if it is a payment ringi
 
@@ -366,7 +366,6 @@ Write the report in this order.
 
 1. Heading: "Ringi check", the Dept. Ref. No. and the subject.
 2. Verdict, in one line:
-   - "Out of scope" if the value is Rs. 50,000 or less.
    - "Wrong approval level" if the clause or level is wrong.
    - "Return for correction" if anything else needs to be sent back, or a reason is missing.
    - "OK to approve" only if nothing needs to be sent back and every reason asked for is given.
